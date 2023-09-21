@@ -29,5 +29,8 @@ Nos inspiramos em dois jogos pertencentes a mesma empresa, SEGA, primeiro sendo 
 
 <h1> Vídeo demonstração do jogo </h1>
 
-Uploading 2023-09-20 23-01-28.mp4…
+
+
+https://github.com/JoaoArthurOA/BirdRunnerGallery/assets/101645963/7b43c606-0f6e-42f5-bf5d-9aab13d913d4
+
 
