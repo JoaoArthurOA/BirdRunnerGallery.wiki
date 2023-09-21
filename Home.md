@@ -31,3 +31,8 @@ Em “créditos” há nossos nomes, incluindo o criador das músicas e um botã
 
 
 Para finalizar, fizemos um botão para sair do aplicativo 
+
+
+Vídeo do Funcionamento do aplicativo
+https://github.com/JoaoArthurOA/BirdRunnerGallery/assets/101645963/01826d23-4ec4-4c77-8b31-063a89361e26
+
